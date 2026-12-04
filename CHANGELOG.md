@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/cockroachdb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([62599d7](https://github.com/CoCreateJS/cockroachdb/commit/62599d76da34286c00cebe0a5fa16f270ea81a0d))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([8569a27](https://github.com/CoCreateJS/cockroachdb/commit/8569a27864c4cf3094c91ebfff35c4a945d2b0f3))
+* update server dependencies and database behavior ([767bb15](https://github.com/CoCreateJS/cockroachdb/commit/767bb15e17850118bc6bc616110325b3aaf04d31))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/cockroachdb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
