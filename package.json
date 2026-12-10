@@ -49,10 +49,10 @@
     "./dist": "./dist/cockroachdb.js"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^3.0.0"
+    "@cocreate/webpack": "^3.0.1"
   },
   "dependencies": {
-    "@cocreate/postgresql": "^3.0.0",
-    "@cocreate/utils": "^3.0.0"
+    "@cocreate/postgresql": "^3.0.1",
+    "@cocreate/utils": "^3.1.0"
   }
 }
