@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/cockroachdb/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([9050dff](https://github.com/CoCreateJS/cockroachdb/commit/9050dff38efea6ec36d286414209574f779f6b70))
+
 ## [3.0.1](https://github.com/CoCreateJS/cockroachdb/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
